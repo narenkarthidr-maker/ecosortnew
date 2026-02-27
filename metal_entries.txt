@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "69a06d3845aa1fad8c49af2f",
+    "weight": 0.45,
+    "fill_level": 0,
+    "type": "METAL",
+    "disposedBy": "Naren",
+    "department": "Production",
+    "date": "2026-02-26",
+    "time": "9:26:40 pm",
+    "status": "success",
+    "binId": "BIN-001",
+    "createdAt": "2026-02-26T15:56:40.205Z",
+    "updatedAt": "2026-02-26T15:56:40.205Z",
+    "__v": 0
+  }
+]
